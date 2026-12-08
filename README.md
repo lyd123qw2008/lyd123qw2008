@@ -1,8 +1,6 @@
 # Yongdan Liu
 
-**Java Backend Engineer · 8 years** · AI Engineering (MCP · Agent Runtime · AI Tooling)
-
-Shenzhen, China
+**Java Backend Engineer · 8 years** · AI Engineering
 
 ---
 
