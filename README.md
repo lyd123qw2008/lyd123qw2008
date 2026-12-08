@@ -13,7 +13,7 @@ Shenzhen, China
 
 ## Featured Projects
 
-### [pi-control-chrome](https://github.com/lyd123qw2008/pi-control-chrome) · ★5
+### [pi-control-chrome](https://github.com/lyd123qw2008/pi-control-chrome)
 Let AI agents drive your real browser — native CDP, MV3 extension, MCP interface, no separate browser needed.
 `JavaScript` `TypeScript` `CDP` `MCP`
 
@@ -21,11 +21,11 @@ Let AI agents drive your real browser — native CDP, MV3 extension, MCP interfa
 One persistent JS kernel; any MCP server mounted as a capability catalog.
 `TypeScript` `MCP` `Agent Runtime`
 
-### [codex-vision-mcp](https://github.com/lyd123qw2008/codex-vision-mcp) · ★1
+### [codex-vision-mcp](https://github.com/lyd123qw2008/codex-vision-mcp)
 An MCP server exposing image understanding to AI coding assistants.
 `JavaScript` `MCP`
 
-### [claude-switch](https://github.com/lyd123qw2008/claude-switch) · ★9
+### [claude-switch](https://github.com/lyd123qw2008/claude-switch)
 Configuration manager for Claude Code — switch profiles without editing files.
 `Shell`
 
