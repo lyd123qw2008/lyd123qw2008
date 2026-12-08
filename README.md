@@ -31,7 +31,7 @@ Configuration manager for Claude Code — switch profiles without editing files.
 
 ## Tech Stack
 
-**Backend** Java · Spring Boot · Spring Cloud · Nacos · MyBatis
-**Data** Kafka · MySQL · SQL Server (sharding) · Redis · Elasticsearch
-**DevOps** Docker · Jenkins · Nginx · Git
-**AI** MCP · Agent Runtime · TypeScript · Go · Python
+- **Backend** — Java · Spring Boot · Spring Cloud · Nacos · MyBatis
+- **Data** — Kafka · MySQL · SQL Server (sharding) · Redis · Elasticsearch
+- **DevOps** — Docker · Jenkins · Nginx · Git
+- **AI** — MCP · Agent Runtime · TypeScript · Go · Python
